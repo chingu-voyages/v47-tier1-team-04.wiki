@@ -20,7 +20,7 @@
 - - Open topic session
 - [Setup the team workflow](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/14) (2 minutes)
 - - Reference: Git - [Defining a Workflow](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) 
-- Begin building [low-fidelity wireframe](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/17) (8 minutes)
+- Begin building [low-fidelity wireframe](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/17) (9 minutes)
 - Discuss the importance of communicating and checking in daily. (1 Minute)
 
 ##### NOTES
