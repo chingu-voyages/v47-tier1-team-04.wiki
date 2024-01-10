@@ -13,6 +13,7 @@
 - - ...and the [technical stack](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/15)
 - Identify everyone's working hours & average time available each week (2 minutes)
 - - [Link to Week 1 When2Meet](https://www.when2meet.com/?22999600-sbeTw)
+- - [Link to Week 2 When2Meet](https://www.when2meet.com/?23033242-gsqEe)
 - - [Link to 24hr When2Meet](https://www.when2meet.com/?23009360-OMLiv)
 - Identify what weekly meetings are needed and their time each week (3 minutes)
 - - Sprint Planning - TBD
