@@ -7,20 +7,20 @@
 #### AGENDA
 - Introductions (10 minutes)
 - ~~[Review Chingu Agile Methodology](https://github.com/chingu-voyages/v47-tier1-team-04/issues/1) (2 minutes)~~
-- - Any questions?
-- - Close our first [issue](https://github.com/chingu-voyages/v47-tier1-team-04/issues/1).
+  - Any questions?
+  - Close our first [issue](https://github.com/chingu-voyages/v47-tier1-team-04/issues/1).
 - Discuss project (3 minutes)
-- - ...and the [technical stack](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/15)
+  - ...and the [technical stack](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/15)
 - Identify everyone's working hours & average time available each week (2 minutes)
-- - [Link to Week 1 When2Meet](https://www.when2meet.com/?22999600-sbeTw)
-- - [Link to Week 2 When2Meet](https://www.when2meet.com/?23033242-gsqEe)
-- - [Link to 24hr When2Meet](https://www.when2meet.com/?23009360-OMLiv)
+  - [Link to Week 1 When2Meet](https://www.when2meet.com/?22999600-sbeTw)
+  - [Link to Week 2 When2Meet](https://www.when2meet.com/?23033242-gsqEe)
+  - [Link to 24hr When2Meet](https://www.when2meet.com/?23009360-OMLiv)
 - Identify what weekly meetings are needed and their time each week (3 minutes)
-- - Sprint Planning - TBD
-- - Sprint Review/Retrospective - TBD
-- - Open topic session
+  - Sprint Planning - TBD
+  - Sprint Review/Retrospective - TBD
+  - Open topic session
 - [Setup the team workflow](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/14) (2 minutes)
-- - Reference: Git - [Defining a Workflow](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) 
+  - Reference: Git - [Defining a Workflow](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) 
 - Begin building [low-fidelity wireframe](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/17) (9 minutes)
 - Discuss the importance of communicating and checking in daily. (1 Minute)
 
