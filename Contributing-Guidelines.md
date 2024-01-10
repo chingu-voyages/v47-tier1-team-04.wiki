@@ -32,23 +32,23 @@ Branches will be named in a format `TBD` by developers in Discussion [#14](https
 Branches should be created if there is an issue to be resolved. If the issue is an objective of this sprint than a parent branch should already be created for you. If one hasn't been then please reach out to the Product Owner. To view a list of all open branches use this [link](https://github.com/chingu-voyages/v47-tier1-team-04/branches) or navigate to all branches in GitHub. Issues warranting a branch will be named in the format `issue-number/type-of-change/description`
 
 Developers propsing changes to code should always do so by first switching to the most relevant branch first.
-For example, if I wanted to add my username to the `CONTRIBUTORS.md` file, I would first switch to the appropriate parent branch. In this case:
-1. `git checkout 22/documentation/insights` Once on this branch we want to create our own branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/<githubusername>` I would want to use the `git switch` command with option `-c` to create and switch simeutanously
-1. `git switch -c 22/feature/documentation-contributors/change-me-to-your-username` You should see a success message such as `Switched to a new branch '22/feature/documentation-contributors/change-me-to-your-username'`
+For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to the appropriate parent branch. In this case:
+1. `git checkout 22/documentation/insights` Once on this branch we want to create our own branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simeutanously to that branch.
+1. `git switch -c 22/feature/documentation-contributors/change-me-to-your-username` If successful a message should appear `Switched to a new branch '22/feature/documentation-contributors/change-me-to-your-username'`
 1. Navigate to the `docs` folder and open up the `CONTRUBUTORS.md` file. 
-1. Use Markdown to create a link to the online profile you would like to share along with your name or username. For example:
+1. Use Markdown to create a link to the user. For example:
 1. `[my-github-username](https://github.com/my-github-username)`
-1. Add to the `CONTRIBUTORS.md` file and save your changes.
-1. Stage your changes by using the `git add` command.
+1. Add to the `CONTRIBUTORS.md` file and save the changes.
+1. Stage all changes by using the `git add .` command.
 1. `git add .` the period represents every change observed at this time.
 1. Commit to changes with a short but descriptive commit message.
-1. `git commit -m 'adds my name to contributors file'` Remember to add and close your message with quotations!
-1. Once you are happy with your addition, you want to push them up to GitHub
-1. `git push` You will get an error for doing this, but luckily the terminal gives you the exact prompt to type into the terminal to fix. Do just that.
+1. `git commit -m 'adds name to contributors file'` Remember to add and close the message with quotations!
+1. Once satisfied with the  addition, push changes up to GitHub
+1. `git push` An error should occur for doing this, but luckily the terminal gives you the exact prompt to type into the terminal to fix. Do just that.
 1. `git push --set-upstream origin 22/feature/documentation-contributors/change-me-to-your-username` This will allow all other developers to see this code on GitHub and everyone else can now switch to this branch and view this code locally if they choose.
 
 ### Pull Requests
-1. Once the code is ready a pull request must be made against the `parent branch` In this case I will navigate to our [GitHub Voyage Repository](https://github.com/chingu-voyages/v47-tier1-team-04) and click on [Pull Requests](https://github.com/chingu-voyages/v47-tier1-team-04/pulls)
+1. Once the code is ready a pull request must be made against the `parent branch` In this case navigate to the [GitHub Voyage Repository](https://github.com/chingu-voyages/v47-tier1-team-04) and click on [Pull Requests](https://github.com/chingu-voyages/v47-tier1-team-04/pulls)
 1. After navigating here click on `New Pull Request`
 1. In this case choose `22/documentation/insights` as the base repository and compare them against the recently created branch `22/feature/documentation-contributors/change-me-to-your-username` 
 ![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/350ded2d-d095-4b17-87bd-547b2f5ac40c)
