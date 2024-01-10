@@ -1,5 +1,3 @@
-# Contributing Guidelines
-
 ## Branch Heirarchy
 1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to be pushed at the end of each Sprint.
 1. The `development` branch represents all working code that passes through the workflow just before reaching production. It should only accept pull requests from parent branches created specifically for issues created by the Product Owner. 
@@ -56,7 +54,5 @@ For example, if I wanted to add my username to the `CONTRIBUTORS.md` file, I wou
 ![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/350ded2d-d095-4b17-87bd-547b2f5ac40c)
 1. Please follow this pattern when making any pull request. Any questions feel free to ask.
 
-
-
-
-
+### Other Considerations
+This is a living document so please allow for this to adopt over time as the project evolves.
