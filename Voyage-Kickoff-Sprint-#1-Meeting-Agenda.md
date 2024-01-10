@@ -3,7 +3,12 @@
 
 **10 January 2024 / 3:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- TBD
+- [Amanda-Libby](https://github.com/Amanda-Libby)
+- [egpennington](https://github.com/egpennington)
+- [mnichols08](https://github.com/mnichols08)
+- [Stacy-Riley](https://github.com/Stacy-Riley)
+- [taswakil](https://github.com/taswakil)
+- [willcburroughs](https://github.com/willcburroughs)
 #### AGENDA
 - Introductions (10 minutes)
 - ~~[Review Chingu Agile Methodology](https://github.com/chingu-voyages/v47-tier1-team-04/issues/1) (2 minutes)~~
@@ -41,5 +46,5 @@
 - [mnichols08](https://github.com/mnichols08) - 1/14/24 - [Build project backlog](https://github.com/orgs/chingu-voyages/projects/187)
 - [jayanti-neu](https://github.com/jayanti-neu) - Participate in [GitHub Discussions](https://github.com/chingu-voyages/v47-tier1-team-04/discussions)
 - [Stacy-Riley](https://github.com/Stacy-Riley) - 1/14/24 - Participate in [GitHub Discussions](https://github.com/chingu-voyages/v47-tier1-team-04/discussions)
-- [taswakil](https://github.com/taswakil) - 1/14/24 - [Create Low-Fidelity Framework](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/17)
+- [taswakil](https://github.com/taswakil) - 1/21/24 - [Create Low-Fidelity Framework](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/17)
 - [willcburroughs](https://github.com/willcburroughs) - 1/14/24 - Participate in [GitHub Discussions](https://github.com/chingu-voyages/v47-tier1-team-04/discussions)
