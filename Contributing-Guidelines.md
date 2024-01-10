@@ -53,6 +53,7 @@ For example, if I wanted to add my username to the `CONTRIBUTORS.md` file, I wou
 1. Once the code is ready a pull request must be made against the `parent branch` In this case I will navigate to our [GitHub Voyage Repository](https://github.com/chingu-voyages/v47-tier1-team-04) and click on [Pull Requests](https://github.com/chingu-voyages/v47-tier1-team-04/pulls)
 1. After navigating here click on `New Pull Request`
 1. In this case choose `22/documentation/insights` as the base repository and compare them against the recently created branch `22/feature/documentation-contributors/change-me-to-your-username` 
+![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/350ded2d-d095-4b17-87bd-547b2f5ac40c)
 1. Please follow this pattern when making any pull request. Any questions feel free to ask.
 
 
