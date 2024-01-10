@@ -3,7 +3,9 @@
 
 **10 January 2024 / 2:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- TBD
+- Amanda
+- Emmett
+- Mikey
 #### AGENDA
 - What is Git? Why are we using it?
 - Ensure that Git in installed locally (`git --version`)
