@@ -52,7 +52,9 @@ For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to
 1. After navigating here click on `New Pull Request`
 1. In this case choose `22/documentation/insights` as the base repository and compare them against the recently created branch `22/feature/documentation-contributors/change-me-to-your-username` 
 ![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/350ded2d-d095-4b17-87bd-547b2f5ac40c)
-1. Please follow this pattern when making any pull request. Any questions feel free to ask.
+1. Please never opt to skip on a question. Just ask anything anytime.
+
+#### Please follow the above guidelines when contributing to our code base in order to keep it organized and concise.
 
 ### Other Considerations
 This is a living document so please allow for this to adopt over time as the project evolves.
