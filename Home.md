@@ -10,3 +10,5 @@ The purpose of this Wiki is to keep a centralized hub for all of our meeting not
 
 #### Useful Links
 - [Project Backlog](https://github.com/orgs/chingu-voyages/projects/187)
+- [How I Teach Git by Thomas Broyer](https://dev.to/tbroyer/how-i-teach-git-3nj3)
+- [Small CSS Library for Semantic HTML](https://codepen.io/mnichols08/pen/ydwwZw)
