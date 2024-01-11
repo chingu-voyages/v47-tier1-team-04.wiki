@@ -1,5 +1,5 @@
 ## Branch Heirarchy
-1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to be pushed at the end of each Sprint.
+1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to be accept changes from `development` at the end of each Sprint.
 1. The `development` branch represents all working code that passes through the workflow just before reaching production. It should only accept pull requests from parent branches created specifically for issues created by the Product Owner. 
 1. Each issue that warrants it's own branch will be given a parent branch name. (i.e `22/documentation/insights`)
 1. Each parent branch should only accept pull requests from direct descendents. 
