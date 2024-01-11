@@ -31,7 +31,7 @@ Branches will be named in a format `TBD` by developers in Discussion [#14](https
 #### Creating a Branch
 Branches should be created if there is an issue to be resolved. If the issue is an objective of this sprint than a parent branch should already be created for you. If one hasn't been then please reach out to the Product Owner. To view a list of all open branches use this [link](https://github.com/chingu-voyages/v47-tier1-team-04/branches) or navigate to all branches in GitHub. Issues warranting a branch will be named in the format `issue-number/type-of-change/description`
 
-Developers propsing changes to code should always do so by first switching to the most relevant branch first.
+Developers proposing changes to code should always do so by first switching to the most relevant branch first.
 For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to the appropriate parent branch. In this case:
 1. `git checkout 22/documentation/insights` Once on this branch we want to create our own branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simeutanously to that branch.
 1. `git switch -c 22/feature/documentation-contributors/change-me-to-your-username` If successful a message should appear `Switched to a new branch '22/feature/documentation-contributors/change-me-to-your-username'`
