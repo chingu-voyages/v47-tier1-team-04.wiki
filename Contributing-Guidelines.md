@@ -5,12 +5,12 @@
 1. Each parent branch should only accept pull requests from direct descendents. 
 
 ## Forking The Repository
-While it may be tempting to [fork](https://github.com/chingu-voyages/v47-tier1-team-04/fork) our repository locally and then clone, it is important to remember by doing so you will detach your local repository with the actual project itself. While it is possible to maintain your local version, I recommend simply cloning our repository to your machine and creating branches. (Not to mention we would not be able to simply switch to your branch to view your codebase). Just keep this in mind if forking the repository instead of cloning it. A huge benefit of forking over cloning is that you can build your own version of this app in your free time or with others.
+While it may be tempting to [fork](https://github.com/chingu-voyages/v47-tier1-team-04/fork) the repository locally and then clone, it is important to remember by doing so you will detach your local repository with the actual project itself. While it is possible to maintain your local version, I recommend simply cloning the repository to your machine and creating branches. (Not to mention that the team would not be able to simply switch to that branch to view its codebase). Just keep this in mind if forking the repository instead of cloning it. A huge benefit of forking over cloning is that you can build your own version of this app in your free time or with others.
 
 ## Cloning The Repository
 It is assumed that you are familiar with how to navigate to the `terminal` on your local machine. Once there, follow these commands to determine you have Git installed.
 1. `git --version` You should see a git version. If not, please install Git. Reach out immediately if you need help.
-1. Navigate to the directory you wish to clone your project inside of (it will name the folder for you and download it within whatever folder you type the clone command into)
+1. Navigate to the directory you wish to clone the project inside of (it will name the folder for you and download it within whatever folder you type the clone command into)
 1. `git status` Confirm that you are not in a git repository already. Hint: you want to see a error `fatal: not a git repository (or any of the parent directories)`
 1. `git clone https://github.com/chingu-voyages/v47-tier1-team-04.git` Download the repository to your local machine
 1. `cd v47-tier1-team-04` change directory into the local repository folder
@@ -23,7 +23,7 @@ nothing to commit, working tree clean
 ```
 
 ### Viewing The Project
-It is yet to be determined which method we will take to launch a development server or any such thing. It is likely that a simple command like `npm run dev` will fire up a development server.
+It is yet to be determined which method the team will take to launch a development server or any such thing. It is likely that a simple command like `npm run dev` will fire up a development server.
 
 ### Branch Naming Convention
 Branches will be named in a format `TBD` by developers in Discussion [#14](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/14) but above is a general idea of a way to do so.
@@ -33,7 +33,7 @@ Branches should be created if there is an issue to be resolved. If the issue is 
 
 Developers proposing changes to code should always do so by first switching to the most relevant branch first.
 For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to the appropriate parent branch. In this case:
-1. `git checkout 22/documentation/insights` Once on this branch we want to create our own branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simeutanously to that branch.
+1. `git checkout 22/documentation/insights` Once on this branch create a new branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simeutanously to that branch.
 1. `git switch -c 22/feature/documentation-contributors/change-me-to-your-username` If successful a message should appear `Switched to a new branch '22/feature/documentation-contributors/change-me-to-your-username'`
 1. Navigate to the `docs` folder and open up the `CONTRUBUTORS.md` file. 
 1. Use Markdown to create a link to the user. For example:
@@ -54,7 +54,7 @@ For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to
 ![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/350ded2d-d095-4b17-87bd-547b2f5ac40c)
 1. Please never opt to skip on a question. Just ask anything anytime.
 
-#### Please follow the above guidelines when contributing to our code base in order to keep it organized and concise.
+#### Please follow the above guidelines when contributing to this code base in order to keep it organized and concise.
 
 ### Other Considerations
 This is a living document so please allow for this to adopt over time as the project evolves.
