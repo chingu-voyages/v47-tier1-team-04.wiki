@@ -1,7 +1,7 @@
 ## Branch Heirarchy
 1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to pull changes from `development` at the end of each Sprint. 
 1. The `development` branch represents all working code that passes through the workflow just before reaching production. It should only accept pull requests from parent branches created specifically for issues created by the Product Owner. Please ensure that `development` always has a production ready codebase by never pushing changes directly to or making pull requests directly to the `development` or `main` branch
-1. Each issue that warrants it's own branch will be given a parent branch name. (i.e `22/documentation/insights`)
+1. Each issue that warrants it's own branch will be given a parent branch name. (i.e [22/documentation/insights](https://github.com/chingu-voyages/v47-tier1-team-04/tree/22/documentation/insights))
 1. Each parent branch should only accept pull requests from direct descendents. 
 
 ## Forking The Repository
