@@ -1,6 +1,6 @@
 # Welcome to the v47-tier1-team-04 Wiki!
 
-The purpose of this Wiki is to keep a centralized hub for all of our meeting notes and agenda. 
+The purpose of this Wiki is to maintain a centralized hub for documentation. 
 
 ## [Contributing Guidelines](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Contributing-Guidelines)
 
