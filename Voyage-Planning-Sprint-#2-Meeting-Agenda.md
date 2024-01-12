@@ -12,6 +12,7 @@
 - Go through the Low Fidelity Wireframe together
 - Git Workflow exercise
 - Talk through user stories together.
+- Schedule next weeks meeting
 ##### NOTES
 This agenda is still in progress. Please reach out if you can think of anything worth discussing at the meeting =)
 #### ACTION ITEMS
