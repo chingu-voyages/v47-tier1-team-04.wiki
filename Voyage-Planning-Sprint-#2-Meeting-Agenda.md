@@ -1,0 +1,20 @@
+## Chingu Voyage 47 - Tier 1 Team #04
+# Sprint #2 - Sprint Planning
+
+**17 January 2023 / 10:00 AM GMT -5 (New York)**
+#### ATTENDEES
+- [TBD](#)
+
+#### AGENDA
+- Sprint #1 - Retrospective & Review
+  - What went well?
+  - What could be improved?
+- Go through the Low Fidelity Wireframe together
+- Git Workflow exercise
+- Talk through user stories together.
+##### NOTES
+This agenda is still in progress. Please reach out if you can think of anything worth discussing at the meeting =)
+#### ACTION ITEMS
+Who - Deadline - Task Description
+
+
