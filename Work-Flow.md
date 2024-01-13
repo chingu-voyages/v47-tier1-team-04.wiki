@@ -1,0 +1,2 @@
+# Work Flow
+Team discusses opportunities for improvement > Product owner opens issue and creates a branch for proposed changes > Developer checks this branch out locally and then creates a new branch. > Developer writes code to fix open issue. > Developer pushes their code to GitHub and makes a Pull Request to bring their code into the branch that was created specifically for this issue. > Code is reviewed by team > If code passes, it merged, otherwise it is revised.
