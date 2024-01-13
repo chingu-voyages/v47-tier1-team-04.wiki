@@ -9,6 +9,7 @@ The purpose of this Wiki is to maintain a centralized hub for documentation.
 ### Meeting Notes
 - [Pre‐Voyage Meeting #1 ‐ Introduction to Git (Optional)](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Pre%E2%80%90Voyage-Meeting-%231-%E2%80%90-Introduction-to-Git-(Optional))
 - [Voyage Kickoff Sprint #1 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Kickoff-Sprint-%231-Meeting-Agenda)
+- [Voyage Planning Sprint #2 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Planning-Sprint-%232-Meeting-Agenda)
 
 #### Other Useful Links
 - [Project Backlog](https://github.com/orgs/chingu-voyages/projects/187)
