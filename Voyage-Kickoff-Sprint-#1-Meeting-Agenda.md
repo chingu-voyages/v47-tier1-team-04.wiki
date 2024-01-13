@@ -21,8 +21,8 @@
   - [Link to Week 2 When2Meet](https://www.when2meet.com/?23033242-gsqEe)
   - [Link to 24hr When2Meet](https://www.when2meet.com/?23009360-OMLiv)
 - Identify what weekly meetings are needed and their time each week (3 minutes)
-  - Sprint Planning - TBD
-  - Sprint Review/Retrospective - TBD
+  - Sprint Planning - 01/17/2024 @ 3:00PM -5 GMT (New York)
+  - Sprint Review/Retrospective - 01/17/2024 @ 3:00PM -5 GMT (New York)
   - Open topic session
 - [Setup the team workflow](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/14) (2 minutes)
   - Reference: Git - [Defining a Workflow](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md) 
