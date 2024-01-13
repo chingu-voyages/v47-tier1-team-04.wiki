@@ -4,6 +4,7 @@ The purpose of this Wiki is to maintain a centralized hub for documentation.
 
 ## Pages
 - [Contributing Guidelines](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Contributing-Guidelines)
+- [Workflow](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Work-Flow)
 
 ### Meeting Notes
 - [Pre‐Voyage Meeting #1 ‐ Introduction to Git (Optional)](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Pre%E2%80%90Voyage-Meeting-%231-%E2%80%90-Introduction-to-Git-(Optional))
