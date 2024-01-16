@@ -6,15 +6,24 @@
 - [TBD](#)
 
 #### AGENDA
-- Sprint #1 - Retrospective & Review
-  - What went well?
-  - What could be improved?
-- Go through the Low Fidelity Wireframe together
-- Git Workflow exercise
-- Talk through user stories together.
-- Schedule next weeks meeting
+- ~~Sprint #1 - Retrospective & Review~~
+  - ~~What went well?~~
+  - ~~What could be improved?~~
+- Walk through the Low Fidelity Wireframe together
+- ~~Git Workflow exercise~~
+- Talk through user stories together, brainstorm
+
+- Sprint Planning
+  - [App Initialization](https://github.com/chingu-voyages/v47-tier1-team-04/issues/59)
+
+- Schedule More Meetings.
+  - We should have a segment dedicated to Sprint Review, where the product owner goes over tasks that were completed in the previous sprint.
+  - Next there should be a segment for a Sprint Retrospective where the team members discuss what went well for them, things that could be improved, and  any roadblocks they may be facing.
+  - Every day of a Sprint, there should really be what is called the Daily Scrum where the team gets together for about 15 minutes to update the group on the status of the tasks they are assigned. This is critical to our success. Please please please participate in the Daily Stand Up, especially while coding!
+ #### Links to When2Meet
   - [Link to Week 3 When2Meet](https://www.when2meet.com/?23093424-X8EJh)
   - [Link to 24hr When2Meet](https://www.when2meet.com/?23009360-OMLiv)
+
 ##### NOTES
 This agenda is still in progress. Please reach out if you can think of anything worth discussing at the meeting =)
 #### ACTION ITEMS
