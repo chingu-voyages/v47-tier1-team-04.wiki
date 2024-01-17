@@ -1,6 +1,6 @@
 # Welcome to the v47-tier1-team-04 Wiki!
 
-The purpose of this Wiki is to maintain a centralized hub for documentation. 
+The purpose of this Wiki is to maintain a centralized hub for documentation pertinent to the success of this team. 
 
 ## Pages
 - [Branch Definitions](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Branch-Explanations)
