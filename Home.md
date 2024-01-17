@@ -5,6 +5,7 @@ The purpose of this Wiki is to maintain a centralized hub for documentation pert
 ## Pages
 - [Branch Definitions](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Branch-Explanations)
 - [Contributing Guidelines](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Contributing-Guidelines)
+- [Issue Types](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Issue-Types)
 - [Workflow](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Work-Flow)
 
 ### Meeting Notes
