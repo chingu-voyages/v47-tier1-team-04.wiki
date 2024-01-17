@@ -35,7 +35,10 @@ Primary Branches are added by the Product Owner at the time of creating an issue
 #### Secondary Branches
  Secondary Branches are created by a developer when assigned a task. They should only be created when a primary branch for the issue already exists. For example we need to [Create a Folder Structure in Issue #37](https://github.com/chingu-voyages/v47-tier1-team-04/issues/37). Every developer should make check out the primary branch locally by typing `git checkout 37/task/folder-structure`. Hint: The branch that is associated with an issue (`bug`, `epic`, `task`, or `user-story`) can always be found underneath the `development` tab of the sidebar of an issue.
 ![image](https://github.com/chingu-voyages/v47-tier1-team-04/assets/33106391/fb7e6710-0c32-4c4d-b5a4-562a62d753e8)
-Once on the primary branch, the developer should create a new branch following an agreed-upon pattern such as: `git switch -c 37/feat/folder-structure/mnichols08`. After changes are made and up to the developer's standards they should be pushed up to GitHub. Once on GitHub a Pull Request should be made for the code from this `Secondary Branch` to be merged with the `Primary Branch`. Once this code makes it into the primary branch, a developer or Product Owner can then make a pull request to merge the `Primary Branch` with `alpha` for additional testing and comparison.
+- Once on the primary branch, the developer should create a new branch following an agreed-upon pattern such as: `git switch -c 37/feat/folder-structure/mnichols08`.
+- After changes are made and up to the developer's standards they should be pushed up to GitHub.
+- Once on GitHub a Pull Request should be made for the code from this `Secondary Branch` to be merged with the `Primary Branch`.
+- Finally when this has been accepted into the `Primary Branch`, a developer or Product Owner can then make a pull request to merge the `Primary Branch` with `alpha` for additional testing and comparison.
 
 
 ##### Deployment
