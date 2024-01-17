@@ -1,8 +1,8 @@
 ## Branch Hierarchy
 1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to pull changes from `development` at the end of each Sprint. 
 1. The `development` branch represents all working code that passes through the workflow just before reaching production. It should only accept pull requests from parent branches created specifically for issues created by the Product Owner. Please ensure that `development` always has a production ready codebase by never pushing changes directly to or making pull requests directly to the `development` or `main` branch
-1. Each issue that warrants it's own branch will be given a parent branch name. (i.e [22/documentation/insights](https://github.com/chingu-voyages/v47-tier1-team-04/tree/22/documentation/insights))
-1. Each parent branch should only accept pull requests from direct descendents. 
+1. Each issue that warrants it's own branch will be given a parent branch name. (i.e [22/epic/documentation](https://github.com/chingu-voyages/v47-tier1-team-04/tree/22/epic/documentation))
+1. Each parent branch should only accept pull requests from direct descendants. 
 
 ## Forking The Repository
 While it may be tempting to [fork](https://github.com/chingu-voyages/v47-tier1-team-04/fork) the repository locally and then clone, it is important to remember by doing so you will detach your local repository with the actual project itself. While it is possible to maintain your local version, I recommend simply cloning the repository to your machine and creating branches. (Not to mention that the team would not be able to simply switch to that branch to view its codebase). Just keep this in mind if forking the repository instead of cloning it. A huge benefit of forking over cloning is that you can build your own version of this app without risking messing up the codebase at all.
@@ -36,7 +36,7 @@ Branches should be created if there is an issue to be resolved. If the issue is 
 
 Developers proposing changes to code should always do so by first switching to the most relevant branch first.
 For example, if adding a username to the `CONTRIBUTORS.md` file, first switch to the appropriate parent branch. In this case:
-1. `git checkout 22/documentation/insights` Once on this branch create a new branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simeutanously to that branch.
+1. `git checkout 22/documentation/insights` Once on this branch create a new branch using a naming convention that everybody agrees upon such as: `22/feature/documentation-contributors/my-github-username` Next, use the `git switch` command with option `-c` to create and switch simultaneously to that branch.
 1. `git switch -c 22/feature/documentation-contributors/change-me-to-your-username` If successful a message should appear `Switched to a new branch '22/feature/documentation-contributors/change-me-to-your-username'`
 1. Navigate to the `docs` folder and open up the `CONTRUBUTORS.md` file. 
 1. Use Markdown to create a link to the user. For example:
