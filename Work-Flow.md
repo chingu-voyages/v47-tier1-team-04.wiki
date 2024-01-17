@@ -7,7 +7,7 @@
 5. Developer makes a pull request to merge their new branch with the one created by Product Owner.
 6. Product Owner reviews and approves or requests changes.
 7. Other developers have opportunity to modify code for a short time.
-8. Code is merged to Epic Branch and then into `alpha`, then `beta `first for testing, then once testing is complete a Pull Request is made into the `development` branch.
+8. Code is merged to Epic Branch and then into `alpha`, then `beta` first for testing, then once testing is complete a Pull Request is made into the `development` branch.
 
 ##### IMPORTANT
 We still have not closed the [Discussion for the Branch Naming Convention](https://github.com/chingu-voyages/v47-tier1-team-04/discussions/14). It behooves you to play around with these in Git to form an opinion about them. 
