@@ -42,5 +42,5 @@ Primary Branches are added by the Product Owner at the time of creating an issue
 
 
 ## Deployment
-A deployment is the act of building our web application on the web. Up until now, some of you may have only built a static website. In this project, we are hopefully going to build a dynamic website. Unfortunately if we opt to build a static website we will be limited to GitHub Pages on deploying our application and it only supports one build at a time. GitHub Pages is more versatile than Netlify as it supports a static build and Netlify does not (out of the box). However we are also only able to deploy a single branch at any given time to GitHub Pages, so it would be tough to justify having all of these branches. Honestly leveraging these branches and having separate testing environments is just a highly profitable item for when it comes to adding value to the project, so I highly encourage us to take this route.
+A deployment is the act of building our web application on the web. We can choose to deploy a static website or a dynamic one.
 
