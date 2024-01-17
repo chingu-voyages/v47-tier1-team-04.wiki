@@ -2,7 +2,7 @@
 1. The `main` branch is the production branch. It will always contain the user-facing code and is scheduled to pull changes from `development` at the end of each Sprint. 
 1. The `development` branch represents all working code that passes through the workflow just before reaching production. It should only accept pull requests from parent branches created specifically for issues created by the Product Owner. Please ensure that `development` always has a production ready codebase by never pushing changes directly to or making pull requests directly to the `development` or `main` branch
 1. Each issue that warrants it's own branch will be given a parent branch name. (i.e [22/epic/documentation](https://github.com/chingu-voyages/v47-tier1-team-04/tree/22/epic/documentation))
-1. Each parent branch should only accept pull requests from direct descendants. 
+1. Each parent branch, defined as `Primary Branch` should only accept pull requests from direct descendants defined as a `Secondary Branch`. 
 
 ## Forking The Repository
 While it may be tempting to [fork](https://github.com/chingu-voyages/v47-tier1-team-04/fork) the repository locally and then clone, it is important to remember by doing so you will detach your local repository with the actual project itself. While it is possible to maintain your local version, I recommend simply cloning the repository to your machine and creating branches. (Not to mention that the team would not be able to simply switch to that branch to view its codebase). Just keep this in mind if forking the repository instead of cloning it. A huge benefit of forking over cloning is that you can build your own version of this app without risking messing up the codebase at all.
