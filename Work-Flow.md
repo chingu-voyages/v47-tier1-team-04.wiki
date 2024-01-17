@@ -1,7 +1,7 @@
 # Work Flow
 
 1. Team holds discussion about opportunities for improvement.
-2. Product Owner opens issue and creates a branch to house proposed changes. (i.e `47/development/addcheckbox`)
+2. Product Owner opens issue and creates a branch to house proposed changes. (i.e `47/task/add-checkbox`)
 3. Developer checks out this branch locally and then proceeds to create their own branch. (i.e `47/feature/checkbox/mnichols08`)
 4. Developer writes code to solve the issue and afterwards pushes the code to GitHub.
 5. Developer makes a pull request to merge their new branch with the one created by Product Owner.
