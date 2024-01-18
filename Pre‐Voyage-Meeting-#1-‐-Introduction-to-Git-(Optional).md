@@ -3,9 +3,9 @@
 
 **10 January 2024 / 2:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- Amanda
-- Emmett
-- Mikey
+- [Amanda-Libby](https://www.github.com/Amanda-Libby)
+- [egpennington](https://www.github.com/egpennington)
+- [mnichols08](https://www.github.com/mnichols08)
 #### AGENDA
 - What is Git? Why are we using it?
 - Ensure that Git in installed locally (`git --version`)
