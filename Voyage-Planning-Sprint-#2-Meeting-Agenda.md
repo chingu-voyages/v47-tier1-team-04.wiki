@@ -16,9 +16,13 @@
 
 
 #### AGENDA
-- ~~Sprint #1 - Retrospective & Review~~
-  - ~~What went well?~~
-  - ~~What could be improved?~~
+- Sprint #1 - Retrospective & Review
+  - What went well?
+    - The group seems to like the documentation and guidance that it provides and has been requested to remain.
+    - We are utilizing the channels necessary to complete technical requirements before the scheduled meeting.
+  - What could be improved?
+    - While we were able to get our code into the `development` branch, we still did not pass the check into `production` (formerly `main`)
+    - We need to make better use of overlapping schedules and leave our comfort zones - turn those cameras on, get to the meetings, communicate, participate in discussions, etc. 
 - Walk through the Low Fidelity Wireframe together
 - ~~Git Workflow exercise~~
 - Talk through user stories together, brainstorm
