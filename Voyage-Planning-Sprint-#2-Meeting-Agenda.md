@@ -1,9 +1,19 @@
 ## Chingu Voyage 47 - Tier 1 Team #04
 # Sprint #2 - Sprint Planning
 
-**17 January 2023 / 10:00 AM GMT -5 (New York)**
+### **17 January 2024 / 10:00 AM - 11:45 AM GMT -5 (New York)**
 #### ATTENDEES
-- [TBD](#)
+- [Amanda-Libby](https://github.com/Amanda-Libby)
+- [jayanti-neu](https://github.com/jayanti-neu)
+- [mnichols08](https://github.com/mnichols08)
+- [Stacy-Riley](https://github.com/Stacy-Riley)
+- [taswakil](https://github.com/taswakil)
+### **17 January 2024 / 8:15 AM - 11:45 AM GMT -9 (Alaska)**
+#### ATTENDEES
+
+- [egpennington](https://github.com/egpennington)
+- [mnichols08](https://github.com/mnichols08)
+
 
 #### AGENDA
 - ~~Sprint #1 - Retrospective & Review~~
