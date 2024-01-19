@@ -1,4 +1,3 @@
-Huh, imagine that here we are developing a task manager to handle our daily responsibilities and here I am typing up a guide to encourage each of you to follow to succeed at this project. Each and every Chingu signed an agreement to follow the [Chingu Code of Conduct](https://github.com/chingu-voyages/v47-tier1-team-04?tab=coc-ov-file#readme) as outlined without our out repository's documentation.
 ## Primary Tasks
 These should be completed every day during Sprints 3-6 without exception. They are imperative to the progress of our team. Once we start coding as a team we will depend on others to move our code forward so please keep that in consideration.
 - [ ] [Review Code Pull Requests](https://github.com/chingu-voyages/v47-tier1-team-04/pulls)(2x Daily Please)
