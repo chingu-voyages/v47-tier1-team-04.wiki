@@ -3,12 +3,14 @@
 
 **10 January 2024 / 3:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- [Amanda-Libby](https://github.com/Amanda-Libby)
-- [egpennington](https://github.com/egpennington)
-- [mnichols08](https://github.com/mnichols08)
-- [Stacy-Riley](https://github.com/Stacy-Riley)
-- [taswakil](https://github.com/taswakil)
-- [willcburroughs](https://github.com/willcburroughs)
+- [x] [Amanda-Libby](https://github.com/Amanda-Libby)
+- [x] [egpennington](https://github.com/egpennington)
+- [ ] [jayanti-neu](https://github.com/jayanti-neu)
+- [x] [mnichols08](https://github.com/mnichols08)
+- [x] [Stacy-Riley](https://github.com/Stacy-Riley)
+- [x] [taswakil](https://github.com/taswakil)
+- [x] [willCBurroughs](https://github.com/willCBurroughs)
+
 #### AGENDA
 - Introductions (10 minutes)
 - ~~[Review Chingu Agile Methodology](https://github.com/chingu-voyages/v47-tier1-team-04/issues/1) (2 minutes)~~
