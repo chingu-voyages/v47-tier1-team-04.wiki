@@ -16,11 +16,11 @@
  - A deployment of `development` is found on Netlify at [https://v47-tier1-team-04-dev.netlify.app/](https://v47-tier1-team-04-dev.netlify.app/).
  - Requires 2 approvals to merge pull request into
 #### `beta`
- The default branch for our repository. This branch represents code that has passed through the `alpha` stage of testing. Thorough testing of the application should be occurring while the code is within this branch. This should happen before a pull request is made into `development`.
+ This branch represents code that has passed through the `alpha` stage of testing. Thorough testing of the application should be occurring while the code is within this branch. This should happen before a pull request is made into `development`.
  - A deployment of `beta` is found on Netlify at [https://v47-tier1-team-04-beta.netlify.app/](https://v47-tier1-team-04-beta.netlify.app/).
  - Requires 1 approvals to merge pull request into
 #### `alpha`
- This branch is where code will be taken to be tested against all other code. All proposed code should enter this staging area first to be compared against other code. This staging area is a filter for catching merge conflicts and to spot bugs that may arise from resolution.
+ The default branch for our repository. This branch is where code will be taken to be tested against all other code. All proposed code should enter this staging area first to be compared against other code. This staging area is a filter for catching merge conflicts and to spot bugs that may arise from resolution.
  - A deployment of `alpha` is found on Netlify at [https://v47-tier1-team-04-alpha.netlify.app/](https://v47-tier1-team-04-alpha.netlify.app/).
 
 ***
