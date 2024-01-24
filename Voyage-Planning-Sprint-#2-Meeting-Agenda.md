@@ -3,16 +3,19 @@
 
 ### **17 January 2024 / 10:00 AM - 11:45 AM GMT -5 (New York)**
 #### ATTENDEES
-- [Amanda-Libby](https://github.com/Amanda-Libby)
-- [jayanti-neu](https://github.com/jayanti-neu)
-- [mnichols08](https://github.com/mnichols08)
-- [Stacy-Riley](https://github.com/Stacy-Riley)
-- [taswakil](https://github.com/taswakil)
+- [x] [Amanda-Libby](https://github.com/Amanda-Libby)
+- [ ] [egpennington](https://github.com/egpennington)
+- [x] [jayanti-neu](https://github.com/jayanti-neu)
+- [x] [mnichols08](https://github.com/mnichols08)
+- [x] [Stacy-Riley](https://github.com/Stacy-Riley)
+- [x] [taswakil](https://github.com/taswakil)
+- [ ] [willCBurroughs](https://github.com/willCBurroughs)
 ### **17 January 2024 / 8:15 AM - 11:45 AM GMT -9 (Alaska)**
 #### ATTENDEES
 
-- [egpennington](https://github.com/egpennington)
-- [mnichols08](https://github.com/mnichols08)
+- [x] [egpennington](https://github.com/egpennington)
+- [x] [mnichols08](https://github.com/mnichols08)
+- [ ] [willCBurroughs](https://github.com/willCBurruoughs)
 
 
 #### AGENDA
