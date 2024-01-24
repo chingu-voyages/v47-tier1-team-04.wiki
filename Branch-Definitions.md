@@ -21,7 +21,7 @@
  - Requires 2 approvals to merge pull request into
 #### `alpha`
  This branch is where code will be taken to be tested against all other code. All proposed code should enter this staging area first to be compared against other code. This staging area is a filter for catching merge conflicts and to spot bugs that may arise from resolution.
- - A deployment of `alpha` is found on Netlify at [https://v47-tier1-team-04-dev-alpha.netlify.app/](https://v47-tier1-team-04-dev-alpha.netlify.app/).
+ - A deployment of `alpha` is found on Netlify at [https://v47-tier1-team-04-alpha.netlify.app/](https://v47-tier1-team-04-alpha.netlify.app/).
  - Requires 1 approval to merge pull request into
 
 ***
