@@ -20,8 +20,13 @@
 
  ### Sprint #2 - Retrospective
   - What went well?
-
+    - Tasks seem to be accomplished efficiently
+    - Several PRs with various branch naming conventions happened
+    - Meeting on Saturday with Emmett and Stacy was very helpful
   - What could be improved?
+    - Scheduling programming sessions together
+    - Participation in Daily Scrum (Standup)
+    - Approving Pull Requests in timely manner
 
  ### Sprint # 3 - Check In
   - [App Initialization](https://github.com/chingu-voyages/v47-tier1-team-04/issues/59)
