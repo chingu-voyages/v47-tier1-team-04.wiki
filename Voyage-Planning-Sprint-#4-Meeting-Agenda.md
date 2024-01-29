@@ -47,7 +47,7 @@
 - [ ] [#127](https://github.com/chingu-voyages/v47-tier1-team-04/issues/127) - User Story XIII - Save Progress
   As a **user** I can **press a button to save my work** and then **close the browser and still come back to the same data.**
   - [ ] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
-  - [ ] #205](https://github.com/chingu-voyages/v47-tier1-team-04/issues/205) - Use local storage to allow a user to save progress
+  - [ ] [#205](https://github.com/chingu-voyages/v47-tier1-team-04/issues/205) - Use local storage to allow a user to save progress
  ### Sprint #5 - Planning (Schedule Additional Meeting For This)
 
  #### Links to When2Meet
