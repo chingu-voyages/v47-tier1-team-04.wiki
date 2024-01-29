@@ -19,15 +19,13 @@
       - [Test the link to the CSS](https://github.com/chingu-voyages/v47-tier1-team-04/issues/93)
       - [Test the JS link with a console.log()](https://github.com/chingu-voyages/v47-tier1-team-04/issues/98)
     - [User Story VII - View Footer](https://github.com/chingu-voyages/v47-tier1-team-04/issues/99)
+    - [User Story IX - View Static Data](https://github.com/chingu-voyages/v47-tier1-team-04/issues/115)
 
  ### Sprint #3 - Retrospective
   - What went well?
 
   - What could be improved?
 
- ### Sprint #3 - Final Status Check In
-  - [App Initialization](https://github.com/chingu-voyages/v47-tier1-team-04/issues/59)
-    - [User Story IX - View Static Data](https://github.com/chingu-voyages/v47-tier1-team-04/issues/115)
  ### Sprint #4 - Check In And Task Assignments
 - [ ] Ensure that [#59](https://github.com/chingu-voyages/v47-tier1-team-04/issues/59) is complete.
 - [ ] [#63](https://github.com/chingu-voyages/v47-tier1-team-04/issues/63)
