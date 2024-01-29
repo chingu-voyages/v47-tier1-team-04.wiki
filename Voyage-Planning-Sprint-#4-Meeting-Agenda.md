@@ -27,6 +27,7 @@
   - What could be improved?
 
  ### Sprint #4 - Check In And Task Assignments
+Sprint 4 Began yesterday and ends Saturday at Midnight. Below are the tasks which must be assigned and completed by then.
 - [ ] Ensure that [#59](https://github.com/chingu-voyages/v47-tier1-team-04/issues/59) is complete.
 - [ ] [#63](https://github.com/chingu-voyages/v47-tier1-team-04/issues/63)
   As a **user**, when first loading the web application, I can see that there is already **data populated within the calendar for me** so that I can **visualize the intended outcome.**
