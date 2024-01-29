@@ -1,7 +1,7 @@
 ## Chingu Voyage 47 - Tier 1 Team #04
 # Sprint #3 - Sprint Planning
 
-### **24 January 2024 / 10:00 AM - 11:30 AM EST GMT -5 (New York)**
+### **29 January 2024 / 6:30 PM EST GMT -5 (New York)**
 #### ATTENDEES
 - [ ] [Amanda-Libby](https://github.com/Amanda-Libby)
 - [ ] [egpennington](https://github.com/egpennington)
