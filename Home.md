@@ -14,6 +14,7 @@ The purpose of this Wiki is to maintain a centralized hub for documentation pert
 - [Voyage Kickoff Sprint #1 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Kickoff-Sprint-%231-Meeting-Agenda)
 - [Voyage Planning Sprint #2 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Planning-Sprint-%232-Meeting-Agenda)
 - [Voyage Planning Sprint #3 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Planning-Sprint-%233-Meeting-Agenda)
+- [Voyage Planning Sprint #4 Meeting Agenda](https://github.com/chingu-voyages/v47-tier1-team-04/wiki/Voyage-Planning-Sprint-%234-Meeting-Agenda)
 
 #### Other Useful Links
 - [Project Backlog](https://github.com/orgs/chingu-voyages/projects/187)
