@@ -8,7 +8,7 @@
 - [x] [jayanti-neu](https://github.com/jayanti-neu)
 - [x] [mnichols08](https://github.com/mnichols08)
 - [x] [Stacy-Riley](https://github.com/Stacy-Riley)
-- [x] [taswakil](https://github.com/taswakil)
+- [ ] [taswakil](https://github.com/taswakil)
 
 #### AGENDA
  ### Sprint #3 Review
