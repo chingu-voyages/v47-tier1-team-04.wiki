@@ -1,14 +1,14 @@
 ## Chingu Voyage 47 - Tier 1 Team #04
 # Sprint #5 - Sprint Planning Meeting
 
-### **7 February 2024 / 2:00 PM GMT -5 (New York)**
+### **7 February 2024 / 2:00 PM - 4:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- [ ] [Amanda-Libby](https://github.com/Amanda-Libby)
+- [x] [Amanda-Libby](https://github.com/Amanda-Libby)
 - [ ] [egpennington](https://github.com/egpennington)
 - [ ] [jayanti-neu](https://github.com/jayanti-neu)
-- [ ] [mnichols08](https://github.com/mnichols08)
-- [ ] [Stacy-Riley](https://github.com/Stacy-Riley)
-- [ ] [taswakil](https://github.com/taswakil)
+- [x] [mnichols08](https://github.com/mnichols08)
+- [x] [Stacy-Riley](https://github.com/Stacy-Riley)
+- [x] [taswakil](https://github.com/taswakil)
 
 #### AGENDA
  ### Sprint #4 Review
@@ -21,34 +21,34 @@
 - [ ] [#129](https://github.com/chingu-voyages/v47-tier1-team-04/issues/129) - User Story XIV - Review Completed Task
   As a **user** I can **review a completed task** by **clicking on it.** Doing so will **change it's status to incomplete.**
   - [x] [#155](https://github.com/chingu-voyages/v47-tier1-team-04/issues/155) - Add functionality to a user interface component that visualizes the task is complete
-  - [ ] [#188](https://github.com/chingu-voyages/v47-tier1-team-04/issues/188) - Create or link functionality to a function that updates the data model that the task is incomplete
+  - [x] [#188](https://github.com/chingu-voyages/v47-tier1-team-04/issues/188) - Create or link functionality to a function that updates the data model that the task is incomplete
 - [x] [#128](https://github.com/chingu-voyages/v47-tier1-team-04/issues/128) - User Story XV - More Details Window
   As a **user** I can **click on an incomplete task** to **view detailed information about it in a popup.**
   - [x] [#167](https://github.com/chingu-voyages/v47-tier1-team-04/issues/167) - Create a modal popup structurally
   - [x] [#168](https://github.com/chingu-voyages/v47-tier1-team-04/issues/168) - Style the modal popup
   - [x] [#169](https://github.com/chingu-voyages/v47-tier1-team-04/issues/169) - Add functionality to modal popup to appear when clicked
   - [x] [#170](https://github.com/chingu-voyages/v47-tier1-team-04/issues/170) - Add functionality to hide the popup
-- [ ] [#127](https://github.com/chingu-voyages/v47-tier1-team-04/issues/127) - User Story XIII - Save Progress
+- [x] [#127](https://github.com/chingu-voyages/v47-tier1-team-04/issues/127) - User Story XIII - Save Progress
   As a **user** I can **press a button to save my work** and then **close the browser and still come back to the same data.**
-  - [ ] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
+  - [x] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
   - [x] [#205](https://github.com/chingu-voyages/v47-tier1-team-04/issues/205) - Use local storage to allow a user to save progress
 
  ### Sprint #4 - Retrospective
   - What went well?
-
+Pair programming, successful Sprint a few days late but we got it done
   - What could be improved?
-
+More attendance to meetings and standups
  ### Sprint #4 - Check In
-- [ ] [#129](https://github.com/chingu-voyages/v47-tier1-team-04/issues/129) - User Story XIV - Review Completed Task
+- [x] [#129](https://github.com/chingu-voyages/v47-tier1-team-04/issues/129) - User Story XIV - Review Completed Task
   As a **user** I can **review a completed task** by **clicking on it.** Doing so will **change it's status to incomplete.**
-  - [ ] [#188](https://github.com/chingu-voyages/v47-tier1-team-04/issues/188) - Create or link functionality to a function that updates the data model that the task is incomplete
+  - [x] [#188](https://github.com/chingu-voyages/v47-tier1-team-04/issues/188) - Create or link functionality to a function that updates the data model that the task is incomplete
 
-- [ ] [#127](https://github.com/chingu-voyages/v47-tier1-team-04/issues/127) - User Story XIII - Save Progress
+- [x] [#127](https://github.com/chingu-voyages/v47-tier1-team-04/issues/127) - User Story XIII - Save Progress
   As a **user** I can **press a button to save my work** and then **close the browser and still come back to the same data.**
-  - [ ] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
+  - [x] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
 
  ### Sprint #5 - Task Assignments
-- [ ] Ensure that [#66](https://github.com/chingu-voyages/v47-tier1-team-04/issues/66) is complete. This should secure the `read` portion.
+- [x] Ensure that [#66](https://github.com/chingu-voyages/v47-tier1-team-04/issues/66) is complete. This should secure the `read` portion.
 - [ ] [#126](https://github.com/chingu-voyages/v47-tier1-team-04/issues/126) - User Story IV - Create New Task
   As a **user** I can **create a new task** by **following an intuitive interface**.
   - [ ] [#193](https://github.com/chingu-voyages/v47-tier1-team-04/issues/193) - Build a user interface for a user to create a new task
@@ -64,7 +64,7 @@
   - [ ] [#199](https://github.com/chingu-voyages/v47-tier1-team-04/issues/199) - Bridge a connection so this tells the backend that this update occurred.
 - [ ] [#125](https://github.com/chingu-voyages/v47-tier1-team-04/issues/125) - User Story VII - Mark Completed
   As a **user** I can **mark a task as completed** so that I can **effectively manage tasks.**
-  - [ ] [#200](https://github.com/chingu-voyages/v47-tier1-team-04/issues/200) - Marking a task as completed changes the view to reflect it is completed
+  - [x] [#200](https://github.com/chingu-voyages/v47-tier1-team-04/issues/200) - Marking a task as completed changes the view to reflect it is completed
   - [ ] [#201](https://github.com/chingu-voyages/v47-tier1-team-04/issues/201) - The 'backend" is informed when the task is marked complete
 - [ ] [#132](https://github.com/chingu-voyages/v47-tier1-team-04/issues/132) - User Story X - Assign Properties
   As a **user** I can **assign a task type, title, description, frequency, and due date** so that I can **maintain an understanding of what tasks I have both completed and have yet to complete.**
