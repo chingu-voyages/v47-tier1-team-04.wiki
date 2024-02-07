@@ -1,5 +1,5 @@
 ## Chingu Voyage 47 - Tier 1 Team #04
-# Sprint #3 - Sprint Planning
+# Sprint #4 - Sprint Planning Meeting
 
 ### **29 January 2024 / 6:30 PM - 7:30PM EST GMT -5 (New York)**
 #### ATTENDEES
