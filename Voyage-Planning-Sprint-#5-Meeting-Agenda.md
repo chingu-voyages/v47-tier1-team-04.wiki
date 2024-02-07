@@ -38,7 +38,7 @@
 
   - What could be improved?
 
- ### Sprint #4 - Check In And Task Assignments
+ ### Sprint #4 - Check In
 - [ ] [#129](https://github.com/chingu-voyages/v47-tier1-team-04/issues/129) - User Story XIV - Review Completed Task
   As a **user** I can **review a completed task** by **clicking on it.** Doing so will **change it's status to incomplete.**
   - [ ] [#188](https://github.com/chingu-voyages/v47-tier1-team-04/issues/188) - Create or link functionality to a function that updates the data model that the task is incomplete
@@ -47,7 +47,7 @@
   As a **user** I can **press a button to save my work** and then **close the browser and still come back to the same data.**
   - [ ] [#186](https://github.com/chingu-voyages/v47-tier1-team-04/issues/186) - Create functionality for updating the app data
 
- ### Sprint #5 - Assignments
+ ### Sprint #5 - Task Assignments
 - [ ] Ensure that [#66](https://github.com/chingu-voyages/v47-tier1-team-04/issues/66) is complete. This should secure the `read` portion.
 - [ ] [#126](https://github.com/chingu-voyages/v47-tier1-team-04/issues/126) - User Story IV - Create New Task
   As a **user** I can **create a new task** by **following an intuitive interface**.
