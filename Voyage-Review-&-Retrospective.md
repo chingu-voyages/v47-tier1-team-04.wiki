@@ -3,12 +3,12 @@
 
 ### **16 February 2024 / 7:00 PM GMT -5 (New York)**
 #### ATTENDEES
-- [ ] [Amanda-Libby](https://github.com/Amanda-Libby)
+- [x] [Amanda-Libby](https://github.com/Amanda-Libby)
 - [ ] [egpennington](https://github.com/egpennington)
 - [ ] [jayanti-neu](https://github.com/jayanti-neu)
-- [ ] [mnichols08](https://github.com/mnichols08)
-- [ ] [Stacy-Riley](https://github.com/Stacy-Riley)
-- [ ] [taswakil](https://github.com/taswakil)
+- [x] [mnichols08](https://github.com/mnichols08)
+- [x] [Stacy-Riley](https://github.com/Stacy-Riley)
+- [x] [taswakil](https://github.com/taswakil)
 
 #### AGENDA
  ### Sprint 6 Review
